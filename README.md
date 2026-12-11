@@ -90,4 +90,14 @@ if __name__ == "__main__":
 
 ### Output:
 
+### OR
+<img width="684" height="189" alt="image" src="https://github.com/user-attachments/assets/8423dac8-6b64-4e11-861d-468856385d23" />
+
+### AND
+<img width="677" height="195" alt="image" src="https://github.com/user-attachments/assets/9aa2d063-a9df-4635-879e-368735d1abb8" />
+
+### NOT
+<img width="682" height="194" alt="image" src="https://github.com/user-attachments/assets/53712427-a3da-4d48-abb4-05471277b0f1" />
+
 ### Result:
+Thus, Implementation of Information Retrieval Using Boolean Model in Python is successfully completed.
